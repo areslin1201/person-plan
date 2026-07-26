@@ -1,0 +1,29 @@
+{
+  "id": "78e40d28-09c3-4fb3-8f15-19e9dd7b567d",
+  "title": "太陽塔羅日誌",
+  "createdAt": "2026-07-26T02:20:36.853Z",
+  "updatedAt": "2026-07-26T02:38:08.467Z",
+  "subtasks": [
+    {
+      "id": "e3bb6f4c-0b06-4274-ba0d-a88dcdabff36",
+      "title": "測試",
+      "note": "",
+      "status": "done",
+      "createdAt": "2026-07-26T02:21:34.346Z",
+      "targetDate": "2026-07-26T02:21:34.346Z",
+      "timeSpentMinutes": 0,
+      "order": 0
+    },
+    {
+      "id": "bdf8e23b-0305-4287-b9ef-4895033b4b1c",
+      "title": "製作banner",
+      "note": "",
+      "status": "todo",
+      "createdAt": "2026-07-26T02:20:42.194Z",
+      "targetDate": "2026-07-26T02:20:42.194Z",
+      "timeSpentMinutes": 0,
+      "order": 1
+    }
+  ],
+  "goal": "A"
+}
